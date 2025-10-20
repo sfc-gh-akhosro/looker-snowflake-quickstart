@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Editor-specific files
+.idea/
+.vscode/
+*.swp
